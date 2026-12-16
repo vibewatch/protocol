@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://protocol-explorer-alpha.vercel.app"),
+  metadataBase: new URL("https://protocol.genisisiq.com"),
   title: "Protocol Explorer · Learn how the internet works",
   description:
     "Watch the internet work, packet by packet. Interactive lessons on HTTP, HTTPS, TCP, UDP, IP, DNS, DHCP, ICMP, SMTP, POP3, IMAP, FTP, SSH and TLS, with every packet decoded byte by byte. In English, Spanish, Portuguese, French, German, Turkish, Indonesian, Japanese, Chinese (Simplified and Traditional), Korean, Hindi, Arabic and Hebrew.",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title: "Protocol Explorer · Learn how the internet works",
     description:
       "Watch the internet work, packet by packet: interactive lessons from DNS and TCP to TLS, with every packet decoded byte by byte.",
-    url: "https://protocol-explorer-alpha.vercel.app/",
+    url: "https://protocol.genisisiq.com/",
     images: [
       {
         url: `${basePath}/og.png`,
@@ -80,7 +80,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Protocol Explorer",
-  url: "https://protocol-explorer-alpha.vercel.app/",
+  url: "https://protocol.genisisiq.com/",
   description:
     "Interactive lessons on how internet protocols work, with every packet decoded byte by byte.",
   applicationCategory: "EducationalApplication",
