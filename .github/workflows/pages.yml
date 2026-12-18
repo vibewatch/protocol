@@ -1,4 +1,7 @@
 name: Deploy to GitHub Pages
+env:
+  GOOGLE_TAG_MANAGER_ID: ${{ vars.GOOGLE_TAG_MANAGER_ID }}
+
 
 on:
   push:
@@ -31,6 +34,8 @@ jobs:
         env:
           NEXT_TELEMETRY_DISABLED: 1
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - name: Inject Google Tag Manager
+        run: node scripts/inject-github-pages-gtm.mjs out
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
